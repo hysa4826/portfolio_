@@ -1,0 +1,34 @@
+/* tokens.css — 04_DESIGN.md와 1:1. 색 · 글자 · 간격은 여기서만 정하고, 모든 HTML과 style.css는 변수만 쓴다.
+   색 6개 이하 · 서체 3종 이하 · 글자 크기는 아래 단계 값만.
+   레퍼런스: Daniel Neath · https://danielneath.com/ (2026-12-09 계산된 값에서 뽑음) */
+:root {
+  /* 색 6개: 바탕 · 흰색 · 회색 · 작업 색 점 3 (TOMFORD 점은 --color-ink) */
+  --color-bg: oklch(0.13 0.004 69.83);
+  --color-ink: oklch(1 0 0);
+  --color-sub: oklch(0.62 0.004 60);
+  --color-line: var(--color-sub);
+  --color-accent: rgb(253, 142, 22);        /* ATTO */
+  --color-dot-miondo: rgb(226, 96, 72);     /* 미온도 */
+  --color-dot-bei: rgb(196, 170, 140);      /* BEI LIGNE */
+
+  /* 서체 2종: Satoshi(영문) · Pretendard(한글) */
+  --font-body: "Satoshi", "Pretendard Variable", "Pretendard", system-ui, sans-serif;
+  --font-head: "Satoshi", "Pretendard Variable", "Pretendard", system-ui, sans-serif;
+
+  /* 글자 크기 */
+  --size-h1: clamp(2rem, 5vw, 4rem);
+  --size-h2: 2rem;
+  --size-h3: 1.25rem;
+  --size-body: 1rem;
+  --size-small: 0.75rem;
+  --size-menu: 0.875rem;  /* 폰 메뉴 14px (03 메뉴 계획) */
+  --leading-body: 1.6;   /* 한글 본문 행간 1.5 이상 */
+  --tracking-body: -0.01em;  /* 한글 본문 자간 -0.02em 이상 */
+
+  /* 간격 */
+  --space-section: clamp(4rem, 10vw, 6rem);
+  --dur-fast: 0.3s;   /* 버튼 · 점 (Daniel Neath .2/.3s) */
+  --dur-slow: 0.8s;   /* 흑백 → 색 (Daniel Neath .8s) */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --space-item: 1.5rem;
+}
